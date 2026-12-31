@@ -1,25 +1,53 @@
-# AI Language Translator
+# AI Language Translator 🌍
 
-A simple language translation web application built with Python and Streamlit.
-It uses the Google Translate service through the `deep-translator` library.
+A simple AI-based Language Translator web application built using Python and Streamlit.
+
+This project uses the `deep-translator` library with MyMemory Translation Service to translate text between different languages.
 
 ## Features
-- Enter text in a text box.
-- Select source language or Auto Detect.
-- Select target language.
-- Translate and display the result.
 
-## Run locally
+- Translate text from one language to another.
+- Supports 9 languages.
+- English, Urdu, Arabic, French, Spanish, German, Hindi, Italian, and Turkish.
+- Simple and user-friendly interface.
+- Displays translated text instantly.
+- No API key required.
+
+## Technologies Used
+
+- Python
+- Streamlit
+- Deep Translator
+- MyMemory Translation Service
+
+## Installation
+
 1. Install Python.
-2. Open this folder in VS Code.
-3. Open the terminal in this folder.
-4. (Optional) Create and activate a virtual environment.
-5. Install requirements:
+2. Open the project folder in PyCharm or VS Code.
+3. Open the terminal.
+4. Install the required libraries:
 
-   `pip install -r requirements.txt`
+```bash
+pip install -r requirements.txt
+```
 
-6. Run:
+## Run the Application
 
-   `python -m streamlit run app.py`
+```bash
+python -m streamlit run app.py
+```
 
-Note: An internet connection is required for translation. No Google API key is required.
+## How to Use
+
+1. Enter the text you want to translate.
+2. Select the source language.
+3. Select the target language.
+4. Click the Translate button.
+5. View the translated text.
+
+**Note:** An active internet connection is required for translation.
+
+## Internship
+
+Developed as part of the CodeAlpha AI Internship.
+
